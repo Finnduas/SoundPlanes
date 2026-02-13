@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+id = "soundPlanes"
+version = "1.0.0"
+name = "Sound Planes"
+tagline = "Auto-Add Sounds To The Sequencer Using Planes"
+maintainer = "Finnduas"
+type = "add-on"
+
+tags = ["Sequencer"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Finnduas",
+  "---- no corp.",
+]
